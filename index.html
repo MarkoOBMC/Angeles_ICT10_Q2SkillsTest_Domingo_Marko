@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>OBMC Clubs</title>
+    <style>
+        body {
+            background: white;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, sans-serif;
+            min-height: 100vh;
+            padding-bottom: 50px;
+            padding: 20px
+        }
+        .header {
+            background: #1f6fb5;
+            color: white;
+            padding: 20px;
+            width: 100%;
+        }
+        .table {
+            margin-bottom: 0;
+        }
+        th {
+            background-color:#ffb347;
+            color: #5a2e0c;
+            font-size: 1.2rem;
+            padding: 15px;
+        }
+        td {
+            padding: 12px;
+            background-color: #fffdf5;
+        }
+        input {
+            align-content: center;
+            background-color: #ffb347;
+            color: #5a2e0c; 
+            border: 2px solid #d2691e;
+        }
+       .btn-primary {
+            background-color: #087830; 
+            border-color: #087830;
+        }
+       .btn-primary:hover {
+            background-color: #054b1d; 
+            border-color: #04431a;
+        }
+         .navbar {
+            background: #087830;
+        }
+        .navbar .nav-link, .navbar .navbar-brand {
+            color: white;
+        }
+         input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+         .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        button {
+            width: 300px;
+            padding: 12px;
+            background: #1f6fb5;
+            color: white;
+            border: none;
+            border-radius: 8px;
+        }
+        button:hover {
+            background: #144a80;
+        }
+        .h3{
+            color: #087830;
+        }
+        select {
+            width: 300px;
+            padding: 12px;
+            border-radius: 8px;}
+    </style>
+</head>
+<body><br>
+
+<div style="text-align: center;">
+    <h3 class="header">Select an OBMC Club</h3><br>
+
+<select id="club" style="border-radius: 5px;">
+    <option value="">Choose a club</option>
+    <option value="varsity">Varsity</option>
+    <option value="math">Math Club</option>
+    <option value="ict">ICT Club</option>
+    <option value="glee">Glee Club</option>
+</select>
+
+<br><br>
+
+<button py-click="showclub">Show</button><br><br>
+
+<p id="cluboutput"></p>
+</div>
+
+ <script type="py" src="main.py"></script>
+</body>
+</html>
